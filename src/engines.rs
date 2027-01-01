@@ -126,8 +126,6 @@ fn root_candidates() -> Vec<PathBuf> {
         .unwrap_or_else(|| PathBuf::from("."));
     roots.push(exe_dir.join("参考软件资料"));
     roots.push(exe_dir.join("..").join("参考软件资料"));
-    roots.push(PathBuf::from(r"F:\9.豆包工程产物\极速优化大师V4\参考软件资料"));
-    roots.push(PathBuf::from(r"F:\9.豆包工程产物\极速优化大师V3.25\参考软件资料"));
     roots
 }
 

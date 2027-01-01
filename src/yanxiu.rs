@@ -60,7 +60,7 @@ pub fn detect_yanxiu() -> Option<String> {
         if !design.is_dir() {
             continue;
         }
-        // 常见布局：D:\3.Design\CAD2025\YanXiu（多一层 CAD 版本目录）
+        // 常见布局：盘符根目录\3.Design\CAD版本目录\YanXiu（多一层 CAD 版本目录）
         if let Ok(cads) = std::fs::read_dir(&design) {
             for cad in cads.flatten() {
                 let cad_dir = cad.path();
