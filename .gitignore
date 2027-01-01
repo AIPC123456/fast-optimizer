@@ -1,0 +1,24 @@
+# Rust 构建产物
+target/
+
+# 临时 / 日志
+*.log
+Cargo-*.toml.bak
+
+# 个人收款 / 关注二维码（不开源随包分发；donate feature 下使用）
+assets/qr_wechat.png
+assets/qr_alipay.png
+assets/qr_douyin.png
+assets/donate.jpg
+
+# 第三方离线网卡 / 无线驱动（闭源二进制，不随源码分发）
+assets/offline-drivers/
+
+# 内部工作文档（待办台账、BUG 排查记录）
+需求台账.md
+BUG记录_*.md
+*.txt
+
+# 系统
+Thumbs.db
+Desktop.ini

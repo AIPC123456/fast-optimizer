@@ -1,0 +1,5 @@
+# 把 MSVC C 运行库静态链接进 exe（/MT），成品不依赖随附的
+# vcruntime140.dll / msvcp140.dll / ucrtbase.dll 等 VC++ 运行库，
+# 客户机器无需额外安装 VC++ Redistributable。
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
